@@ -2,6 +2,7 @@
 - id (int, primary key)
 - id_posts
 - id_comments
+- id_notifications
 - username (string)
 - first_name (string)
 - last_name (string)
@@ -47,9 +48,5 @@
 
 ### Admin Table
 - id (int, primary key)
-- username (string, unique)
-- password (string, hashed)
-
-### Role Table
-- id (int, primary key)
-- name (string)
+- id_user (int, foreign key referencing User.id, one-to-one relationship)
+- isAdmin (boolean)
