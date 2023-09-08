@@ -1,5 +1,7 @@
 ### User Table
 - id (int, primary key)
+- id_posts
+- id_comments
 - username (string)
 - first_name (string)
 - last_name (string)
@@ -14,6 +16,7 @@
 - id (int, primary key)
 - id_user (int, foreign key referencing User.id, one-to-many relationship)
 - content (text)
+- picture (string, path to the image)
 - created_at (datetime)
 - updated_at (datetime)
 
@@ -29,7 +32,6 @@
 - id (int, primary key)
 - id_user1 (int, foreign key referencing User.id, one-to-one relationship)
 - id_user2 (int, foreign key referencing User.id, one-to-one relationship)
-- request_date (datetime)
 - status (enum: pending, accepted, declined)
 - created_at (datetime)
 - updated_at (datetime)
