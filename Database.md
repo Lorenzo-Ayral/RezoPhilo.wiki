@@ -6,7 +6,7 @@
 - email (string, unique)
 - password (string, hashed)
 - date_of_birth (date)
-- profile_photo (string, path to the image)
+- profile_picture (string, path to the image)
 - created_at (datetime)
 - updated_at (datetime)
 
