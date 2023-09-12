@@ -15,7 +15,6 @@
 ### Post
 
 - id (int, primary key)
-- title (string, length 255)
 - content (text)
 - author_id (int, foreign key referencing User.id, many-to-one relationship)
 - created_at (datetime)
@@ -53,4 +52,4 @@
 ### Admin 
 - id (int, primary key)
 - user_id (int, foreign key referencing User.id, one-to-one relationship)
-- isAdmin (boolean)
+- is_admin (boolean)
