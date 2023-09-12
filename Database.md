@@ -1,4 +1,4 @@
-### User Table
+### User
 
 - id (int, primary key)
 - username (string, length 255)
@@ -12,7 +12,7 @@
 - updated_at (datetime_immutable, nullable)
 
 
-### Post Table
+### Post
 
 - id (int, primary key)
 - title (string, length 255)
@@ -22,7 +22,7 @@
 - updated_at (datetime, nullable)
 
 
-### Comment Table
+### Comment
 
 - id (int, primary key)
 - user_id (int, foreign key referencing User.id, many-to-one relationship)
@@ -32,7 +32,7 @@
 - updated_at (datetime_immutable, nullable)
 
 
-### Notification Table
+### Notification
 
 - id (int, primary key)
 - user_id (int, foreign key referencing User.id, many-to-one relationship)
@@ -42,7 +42,7 @@
 - updated_at (datetime_immutable, nullable)
 
 
-### Friendship Table
+### Friendship
 - id (int, primary key)
 - user1_id (int, foreign key referencing User.id, one-to-one relationship)
 - user2_id (int, foreign key referencing User.id, one-to-one relationship)
@@ -50,7 +50,7 @@
 - created_at (datetime)
 - updated_at (datetime)
 
-### Admin Table
+### Admin 
 - id (int, primary key)
-- id_user (int, foreign key referencing User.id, one-to-one relationship)
+- user_id (int, foreign key referencing User.id, one-to-one relationship)
 - isAdmin (boolean)
