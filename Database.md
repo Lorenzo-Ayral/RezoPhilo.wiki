@@ -1,4 +1,4 @@
-### User Table:
+### User Table
 
 - id (int, primary key)
 - username (string, length 255)
@@ -12,7 +12,7 @@
 - updated_at (datetime_immutable, nullable)
 
 
-### Post Table:
+### Post Table
 
 - id (int, primary key)
 - title (string, length 255)
@@ -22,7 +22,7 @@
 - updated_at (datetime, nullable)
 
 
-### Comment Table:
+### Comment Table
 
 - id (int, primary key)
 - user_id (int, foreign key referencing User.id, many-to-one relationship)
@@ -32,7 +32,7 @@
 - updated_at (datetime_immutable, nullable)
 
 
-### Notification Table:
+### Notification Table
 
 - id (int, primary key)
 - user_id (int, foreign key referencing User.id, many-to-one relationship)
