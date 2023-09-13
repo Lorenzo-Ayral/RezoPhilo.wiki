@@ -1,6 +1,7 @@
 ### User
 
 - id (int, primary key)
+- role (json)
 - username (string, length 255)
 - first_name (string, length 255)
 - last_name (string, length 255)
@@ -48,8 +49,3 @@
 - status (enum: pending, accepted, declined)
 - created_at (datetime)
 - updated_at (datetime)
-
-### Admin 
-- id (int, primary key)
-- user_id (int, foreign key referencing User.id, one-to-one relationship)
-- is_admin (boolean)
