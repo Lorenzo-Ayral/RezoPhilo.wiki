@@ -1,1 +1,1 @@
-![image](https://github.com/Lorenzo-Ayral/3wa/assets/62961070/61cc57a9-a41f-41b3-8811-177e00ff9b16)
+![image](https://github.com/Lorenzo-Ayral/3wa/assets/62961070/6eb53f81-1397-4efc-8993-e9127dfed762)
