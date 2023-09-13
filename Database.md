@@ -43,8 +43,8 @@
 
 ### Friendship
 - id (int, primary key)
-- user1_id (int, foreign key referencing User.id, one-to-one relationship)
-- user2_id (int, foreign key referencing User.id, one-to-one relationship)
+- sender_id (int, foreign key referencing User.id, many-to-one relationship)
+- receiver_id (int, foreign key referencing User.id, many-to-one relationship)
 - status (enum: pending, accepted, declined)
 - created_at (datetime)
 - updated_at (datetime)
